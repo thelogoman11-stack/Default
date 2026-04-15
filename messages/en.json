@@ -1,0 +1,139 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "gallery": "Gallery",
+    "team": "Our Team",
+    "contact": "Contact",
+    "book": "Book Appointment"
+  },
+  "hero": {
+    "tagline": "World-Class Dental Care",
+    "headline1": "Your Smile,",
+    "headline2": "Our Masterpiece",
+    "subheadline": "Experience dentistry reimagined — where artistry meets precision, and every visit transforms your confidence.",
+    "cta_book": "Book Your Consultation",
+    "cta_services": "Explore Services",
+    "scroll": "Scroll to discover"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Crafting beautiful, healthy smiles with the most advanced techniques in modern dentistry.",
+    "items": {
+      "smile_design": {
+        "name": "Smile Design",
+        "desc": "A complete digital smile analysis and transformation tailored to your unique facial features."
+      },
+      "veneers": {
+        "name": "Porcelain Veneers",
+        "desc": "Ultra-thin, hand-crafted shells that redefine the shape, colour, and symmetry of your smile."
+      },
+      "whitening": {
+        "name": "Teeth Whitening",
+        "desc": "Professional in-clinic whitening delivering brilliant, natural-looking results in a single session."
+      },
+      "implants": {
+        "name": "Dental Implants",
+        "desc": "Permanent titanium roots that restore missing teeth with the look, feel, and strength of natural teeth."
+      },
+      "crowns": {
+        "name": "Crowns & Bridges",
+        "desc": "Premium ceramic restorations designed to seamlessly blend with your natural dentition."
+      },
+      "orthodontics": {
+        "name": "Orthodontics",
+        "desc": "Invisalign and clear aligner systems for a straighter smile — discreetly and comfortably."
+      }
+    }
+  },
+  "gallery": {
+    "title": "Smile Transformations",
+    "subtitle": "Real patients. Real results. Drag to compare.",
+    "before": "Before",
+    "after": "After"
+  },
+  "testimonials": {
+    "title": "What Our Patients Say",
+    "subtitle": "Thousands of smiles transformed. Here are a few of their stories.",
+    "items": [
+      {
+        "name": "Sarah Al-Rashid",
+        "role": "Veneers Patient",
+        "quote": "I've always been self-conscious about my smile. After my veneer treatment at Athr, I finally feel truly confident. The attention to detail is extraordinary.",
+        "rating": 5
+      },
+      {
+        "name": "Mohammed Hassan",
+        "role": "Implants Patient",
+        "quote": "The team at Athr made the implant process completely stress-free. The result looks and feels exactly like my natural teeth. Truly world-class care.",
+        "rating": 5
+      },
+      {
+        "name": "Layla Karimi",
+        "role": "Smile Design Patient",
+        "quote": "From the digital preview to the final result, every step was flawless. My Hollywood smile exceeded all my expectations.",
+        "rating": 5
+      },
+      {
+        "name": "Omar Al-Farsi",
+        "role": "Orthodontics Patient",
+        "quote": "The Invisalign treatment was incredibly comfortable and the results speak for themselves. I couldn't be happier with my new smile.",
+        "rating": 5
+      }
+    ]
+  },
+  "team": {
+    "title": "Meet Our Specialists",
+    "subtitle": "A team of dedicated experts committed to elevating your dental experience.",
+    "members": [
+      {
+        "name": "Dr. Lina Al-Sayed",
+        "specialty": "Cosmetic Dentistry & Smile Design",
+        "credentials": "BDS, MSc Aesthetic Dentistry — King's College London"
+      },
+      {
+        "name": "Dr. Khalid Mansour",
+        "specialty": "Implantology & Oral Surgery",
+        "credentials": "BDS, Diploma in Implantology — NYU College of Dentistry"
+      },
+      {
+        "name": "Dr. Rania Al-Jabri",
+        "specialty": "Orthodontics & Invisalign",
+        "credentials": "BDS, MSc Orthodontics — University of Manchester"
+      }
+    ]
+  },
+  "booking": {
+    "title": "Book Your Appointment",
+    "subtitle": "Take the first step toward the smile you deserve.",
+    "step1": "Choose Service",
+    "step2": "Pick a Time",
+    "step3": "Your Details",
+    "name": "Full Name",
+    "phone": "Phone Number",
+    "email": "Email Address",
+    "notes": "Additional Notes",
+    "notes_placeholder": "Any specific concerns or questions?",
+    "submit": "Confirm Appointment",
+    "success_title": "Appointment Requested!",
+    "success_message": "We'll confirm your appointment within 24 hours. Looking forward to seeing you.",
+    "select_service": "Select a service",
+    "select_date": "Select a date",
+    "select_time": "Select a time"
+  },
+  "footer": {
+    "tagline": "Where artistry meets precision in dentistry.",
+    "address": "Riyadh, Saudi Arabia",
+    "phone": "+966 11 000 0000",
+    "email": "hello@athrdental.com",
+    "hours": "Sun–Thu: 9am – 9pm",
+    "rights": "All rights reserved.",
+    "links": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    }
+  },
+  "whatsapp": {
+    "message": "Hello! I'd like to book an appointment at Athr Dental Clinic."
+  }
+}
